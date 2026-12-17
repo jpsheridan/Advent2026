@@ -1,0 +1,17 @@
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\bin\x64\Release\net10.0-windows\Advent2026.exe
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\bin\x64\Release\net10.0-windows\Advent2026.dll.config
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\bin\x64\Release\net10.0-windows\Advent2026.deps.json
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\bin\x64\Release\net10.0-windows\Advent2026.runtimeconfig.json
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\bin\x64\Release\net10.0-windows\Advent2026.dll
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\bin\x64\Release\net10.0-windows\Advent2026.pdb
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\AdventCode.Form1.resources
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.csproj.GenerateResource.cache
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.AssemblyInfoInputs.cache
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.AssemblyInfo.cs
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.csproj.CoreCompileInputs.cache
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.dll
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\refint\Advent2026.dll
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.pdb
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\Advent2026.genruntimeconfig.cache
+C:\Users\John\source\repos\AdventOfCode\Advent2026net\Advent2026\obj\x64\Release\net10.0-windows\ref\Advent2026.dll
